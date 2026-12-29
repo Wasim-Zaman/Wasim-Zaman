@@ -1,163 +1,79 @@
-<h1 align="center">👋 Hi, I'm Wasim Zaman</h1>
-<h3 align="center">Full‑Stack Flutter & Node.js Developer</h3>
+<h1 align="center">Wasim Zaman</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=24&pause=1000&color=F75C7E&center=true&vCenter=true&random=false&width=600&lines=Full-Stack+Flutter+Developer;Node.js+Backend+Specialist;Clean+Architecture+Enthusiast;Always+Learning+New+Technologies" alt="Typing SVG" />
+  <strong>Senior Full Stack Engineer &amp; Team Lead at GS1 Saudi Arabia</strong><br>
+  Founder of SairaTec
 </p>
 
-✨ Currently building and leading **Saudi Business Counsil** For Nartec Solutions as well as **Good JUJU** Scientific App For Zenclouds Technologies </br>
-🌱 Learning **Docker**, & mastering deployment with Nginx & Linux VPS
-
----
-
-## 💼 About Me
-
-I am a full‑stack developer specializing in Flutter (Dart) on the frontend and Node.js on the backend. I always apply **clean architecture** principles and split code into modular layers.  
-I regularly implement state management using **Riverpod**, **GetX**, and **Flutter Bloc** depending on the project scope.
-
-I commonly utilize:
-- **Prisma** and **Mongoose** ORM/ODM for database interactions (MSSQL, MongoDB, MySQL)
-- **Redis** for caching and fast access patterns
-- **Firebase** and **Supabase** for serverless backends
-- VPS deployment via Linux, managing DNS & reverse proxy using **Nginx**
-- **Docker** for containerized deployment
-- **Windows IIS**—expert at deploying apps for Nartec Solutions & GS1KSA
-
----
-
-## 🛠️ Tech Stack & Skills
-
-### 📱 Frontend & Mobile Development
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=flutter,dart,html,css,js,ts" alt="Frontend Skills" />
+<p align="center">
+  <a href="https://wasim-zaman-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://github.com/Wasim-Zaman?tab=repositories">Repositories</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/wasim-zaman-8227a6252/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:wasimxaman13@gmail.com">Email</a>
 </p>
 
-### 🔧 Backend & Server Technologies
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,jwt" alt="Backend Skills" />
-</p>
+**I’ve worked on both sides of a barcode scan.** On the phone, I integrated the scanner into the GS1 KSA app as the lead Flutter developer. On the server, I built an API that looks up product data using a Global Trade Item Number (GTIN).
 
-### 🗄️ Databases & ORMs
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis,prisma" alt="Database Skills" />
-</p>
+At **GS1 Saudi Arabia**, I lead an engineering team and work on API design, database architecture, and production releases. My main tools are TypeScript with Node.js and Dart with Flutter.
 
-### ☁️ Cloud & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=aws,azure,heroku,vercel,netlify,docker,nginx,linux" alt="Cloud & DevOps Skills" />
-</p>
+Through **SairaTec**, I build independent mobile apps. One of them, **NanoMind**, runs AI models directly on the device so people can use it offline.
 
-### 🔥 Backend as a Service
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=firebase,supabase" alt="BaaS Skills" />
-</p>
+## [GitScribe](https://github.com/Wasim-Zaman/GitScribe) · From Git history to a weekly report
 
-### 🔄 State Management & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,postman" alt="Tools & Development" />
-</p>
+A feature might take five commits to finish. In a weekly report, it probably deserves one row. I built GitScribe to turn that history into a work log you can paste into Google Sheets.
 
-### 🎯 Specialized Skills
-<div align="center">
+```bash
+python main.py --repo ~/code/api \
+  "my commits this week"
+```
 
-| **Category** | **Technologies** |
-|-------------|------------------|
-| **State Management** | Riverpod • GetX • Flutter Bloc • Provider |
-| **Authentication** | JWT • OAuth • Firebase Auth • Supabase Auth |
-| **Real-time** | WebSockets • Socket.io • Firebase Realtime |
-| **Deployment** | Linux VPS • Nginx • IIS • Play Store • App Store |
+**How do you catch a missing commit in an AI-generated summary?**
 
-</div>
+I ask the model to group related commits and explain what changed. Each proposed row must include the commit IDs it summarizes.
 
----
+My Python validator compares those IDs with the ones Git returned. It blocks the export if a commit is missing, appears in two rows, or has an unknown ID. It also takes the dates directly from Git.
 
-## 🚀 Featured Projects
+[Read the agent instructions](https://github.com/Wasim-Zaman/GitScribe/blob/4c2d171cdc4ffa0ebe9a724414320bbd0137d70a/main.py#L37-L86) &nbsp;·&nbsp; [See the validation code](https://github.com/Wasim-Zaman/GitScribe/blob/4c2d171cdc4ffa0ebe9a724414320bbd0137d70a/tools/output_rail.py#L78-L138)
 
-➡️ Explore all projects: [github.com/Wasim‑Zaman](https://github.com/Wasim-Zaman)
+## Libraries and developer tools
 
-<div align="center">
+| Project | What you can do with it |
+| :--- | :--- |
+| [**ZATCA QR Generator**](https://github.com/Wasim-Zaman/zatca-qr-generator) | Generate QR codes for Saudi e-invoices from invoice details or signed data using TypeScript or JavaScript. |
+| [**Flutter Easy Paginate**](https://github.com/Wasim-Zaman/flutter_easy_paginate) | Load more items as a user scrolls through a list or grid. Supply your own `onNextPage` callback and loading widget. |
+| [**Uploadware**](https://github.com/Wasim-Zaman/uploadware) | Configure file fields, accepted MIME types, and size limits for Express routes using typed Multer middleware. |
+| [**Cubit Generator**](https://github.com/Wasim-Zaman/cubit_generator) | Generate a Flutter Cubit and its matching state file with a single Dart CLI command. |
 
-| 🎯 **Project** | 🛠️ **Stack Highlights** | 🔗 **Status** |
-|---------------|-------------------------|---------------|
-| **GTrack** | Flutter + Firebase + Node.js + Real-time tracking | 🚀 Active |
-| **QMS** | Flutter + Node.js + WebSocket + Queue Management | 🔥 Production |
-| **Afriva** | Cross-platform Flutter + Firebase/Supabase | ✨ Released |
+## What I’ve built with teams
 
-</div>
+**Product data at GS1 Saudi Arabia**<br>
+I built the Foreign GTIN API v2 and an AI tool that suggests product classification codes (GPC) and customs codes (HS). For companies managing many products, I added bulk PDF generation for barcodes and QR codes.
 
----
+**Member and staff portals**<br>
+I developed the backend services for both GS1 portals. I also rewrote a legacy service in TypeScript, adding background workers and caching. I set up staging and Jenkins pipelines so the team could deploy without interrupting users.
 
-## 📊 GitHub Analytics
+**Identity and access**<br>
+I built a Flutter authenticator that generates time-based one-time passwords. I’m now designing single sign-on with OpenID Connect.
 
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Wasim-Zaman&show_icons=true&theme=radical&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Wasim-Zaman&layout=compact&theme=radical&langs_count=8"/>
-</div>
+**Real-time patient queues at Nartec**<br>
+I worked on a queue management system that issues tickets and tracks patients across departments. The [Node.js API](https://github.com/Wasim-Zaman/qms_api_nartec) publishes queue changes over WebSockets. The [Flutter TV app](https://github.com/Wasim-Zaman/qms_tv_app) displays the queue in the waiting room.
 
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Wasim-Zaman&theme=radical" alt="GitHub Streak" />
-</div>
+<details>
+<summary><strong>My engineering toolkit</strong></summary>
 
----
+| Area | Tools I use |
+| :--- | :--- |
+| Backend | TypeScript, Node.js, NestJS, Express, Go, Python |
+| Storage | PostgreSQL, SQL Server, MongoDB, SQLite, Prisma |
+| Background jobs and messaging | Redis, BullMQ, WebSockets, Socket.IO |
+| Mobile | Flutter, Dart, Riverpod, BLoC, Dio, iOS Live Activities |
+| Infrastructure | Docker, Jenkins, GitHub Actions, Azure, Linux, Nginx, IIS, PM2 |
+| Applied AI | OpenAI Agents SDK, LangGraph, embeddings, retrieval-augmented generation, on-device inference |
 
-## 🏆 Achievements & Contributions
+</details>
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=Wasim-Zaman&theme=radical&no-frame=true&no-bg=true&margin-w=4&row=1" alt="GitHub Trophies" />
-</div>
+## Work with me
 
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Wasim-Zaman&theme=radical" alt="Contribution Graph" />
-</div>
+I’m interested in collaborating on Flutter packages, Node.js tooling, and AI applications that work offline. If you use one of my libraries, I’d love to hear about a case it doesn’t handle yet. An example input and the result you expected are a great place to start.
 
----
-
-## 📈 Coding Activity
-
-<div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Wasim-Zaman&theme=radical" alt="Profile Summary" />
-</div>
-
----
-
-## 📫 Let's Connect & Collaborate
-
-<div align="center">
-
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:wasimxaman13@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/wasim-zaman-8227a6252)
-[![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Wasim-Zaman)
-
-</div>
-
-<div align="center">
-  <img src="https://komarev.com/ghpvc/?username=Wasim-Zaman&color=brightgreen&style=for-the-badge" alt="Profile Views" />
-</div>
-
----
-
-## 💡 What Sets Me Apart
-
-<div align="center">
-
-🎯 **Clean Architecture Advocate** • 🚀 **Performance Optimizer** • 🔧 **Full-Stack Problem Solver**
-
-</div>
-
-- ✅ **Scalable Solutions**: Building apps that grow with your business
-- 🏗️ **Clean Code**: Maintainable, testable, and well-documented code
-- 🔄 **Agile Mindset**: Continuous learning and adaptation
-- 🤝 **Team Player**: Great at collaborating and mentoring
-
----
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical" alt="Random Dev Quote" />
-</div>
-
----
-
-<div align="center">
-  <h3>⭐ Don't forget to star my repositories if you find them useful! ⭐</h3>
-  <p><em>Open to collaborating on Flutter, Node.js, Firebase, Docker, and clean-architecture projects!</em></p>
-</div>
+[wasimxaman13@gmail.com](mailto:wasimxaman13@gmail.com) &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/wasim-zaman-8227a6252/)
