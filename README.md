@@ -1,5 +1,6 @@
 <p align="center">
-  <a href="https://wasim-zaman-portfolio.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:161533,57:6249B0,100:F57991&amp;height=198&amp;section=header&amp;text=Wasim%20Zaman&amp;fontSize=66&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=39&amp;desc=Senior%20Full%20Stack%20Engineer%20%26%20Team%20Lead&amp;descSize=22&amp;descAlignY=63" alt="Wasim Zaman • Senior Full Stack Engineer &amp; Team Lead" width="100%" /></a>
+  <img width="1240" height="1024" alt="image" src="https://github.com/user-attachments/assets/24d826bf-6117-4665-8a55-5fa2f77231bb" />
+
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=2900&amp;pause=1200&amp;color=DC567C&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Team+Lead+at+GS1+Saudi+Arabia;Founder+of+SairaTec;Building+Node.js+APIs+and+Flutter+apps;Exploring+on-device+AI" alt="Team Lead at GS1 Saudi Arabia • Founder of SairaTec • Node.js, Flutter and on-device AI" />
 </p>
 
