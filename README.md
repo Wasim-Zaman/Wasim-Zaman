@@ -1,7 +1,5 @@
 <p align="center">
-  <img width="350" alt="image" src="https://github.com/user-attachments/assets/24d826bf-6117-4665-8a55-5fa2f77231bb" />
-
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=2900&amp;pause=1200&amp;color=DC567C&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Team+Lead+at+GS1+Saudi+Arabia;Founder+of+SairaTec;Building+Node.js+APIs+and+Flutter+apps;Exploring+on-device+AI" alt="Team Lead at GS1 Saudi Arabia • Founder of SairaTec • Node.js, Flutter and on-device AI" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=2900&amp;pause=1200&amp;color=DC567C&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Team+Lead+at+GS1+Saudi+Arabia;Founder+of+SairaTec;Building+Node.js+APIs+and+Flutter+apps;Exploring+on-device+AI" alt="Team Lead at GS1 Saudi Arabia • Founder of SairaTec • Node.js, Flutter and on-device AI" />
 </p>
 
 <p align="center">
