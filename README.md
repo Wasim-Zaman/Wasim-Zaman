@@ -1,79 +1,58 @@
-<h1 align="center">Wasim Zaman</h1>
-
 <p align="center">
-  <strong>Senior Full Stack Engineer &amp; Team Lead at GS1 Saudi Arabia</strong><br>
-  Founder of SairaTec
-</p>
+  <a href="https://wasim-zaman-portfolio.vercel.app/"><img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:161533,57:6249B0,100:F57991&amp;height=198&amp;section=header&amp;text=Wasim%20Zaman&amp;fontSize=66&amp;fontColor=FFFFFF&amp;animation=fadeIn&amp;fontAlignY=39&amp;desc=Senior%20Full%20Stack%20Engineer%20%26%20Team%20Lead&amp;descSize=22&amp;descAlignY=63" alt="Wasim Zaman • Senior Full Stack Engineer &amp; Team Lead" width="100%" /></a>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=23&amp;duration=2900&amp;pause=1200&amp;color=DC567C&amp;center=true&amp;vCenter=true&amp;width=620&amp;lines=Team+Lead+at+GS1+Saudi+Arabia;Founder+of+SairaTec;Building+Node.js+APIs+and+Flutter+apps;Exploring+on-device+AI" alt="Team Lead at GS1 Saudi Arabia • Founder of SairaTec • Node.js, Flutter and on-device AI" />
+</p><p align="center">
+  <a href="https://wasim-zaman-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7358C7?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/wasim-zaman-8227a6252/"><img src="https://img.shields.io/badge/LinkedIn-146CBA?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:wasimxaman13@gmail.com"><img src="https://img.shields.io/badge/Email-BE415B?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/Wasim-Zaman?tab=repositories"><img src="https://img.shields.io/badge/Repositories-253354?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Repositories" /></a>
+</p>👋 A little about me
+I’m Wasim, a Pakistani software engineer based in Riyadh. I lead an engineering team at GS1 Saudi Arabia and build independent mobile apps through SairaTec, the company I founded.
 
-<p align="center">
-  <a href="https://wasim-zaman-portfolio.vercel.app/"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Wasim-Zaman?tab=repositories">Repositories</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/wasim-zaman-8227a6252/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:wasimxaman13@gmail.com">Email</a>
-</p>
-
-**I’ve worked on both sides of a barcode scan.** On the phone, I integrated the scanner into the GS1 KSA app as the lead Flutter developer. On the server, I built an API that looks up product data using a Global Trade Item Number (GTIN).
-
-At **GS1 Saudi Arabia**, I lead an engineering team and work on API design, database architecture, and production releases. My main tools are TypeScript with Node.js and Dart with Flutter.
-
-Through **SairaTec**, I build independent mobile apps. One of them, **NanoMind**, runs AI models directly on the device so people can use it offline.
-
-## [GitScribe](https://github.com/Wasim-Zaman/GitScribe) · From Git history to a weekly report
-
-A feature might take five commits to finish. In a weekly report, it probably deserves one row. I built GitScribe to turn that history into a work log you can paste into Google Sheets.
-
-```bash
-python main.py --repo ~/code/api \
-  "my commits this week"
-```
-
-**How do you catch a missing commit in an AI-generated summary?**
-
-I ask the model to group related commits and explain what changed. Each proposed row must include the commit IDs it summarizes.
-
-My Python validator compares those IDs with the ones Git returned. It blocks the export if a commit is missing, appears in two rows, or has an unknown ID. It also takes the dates directly from Git.
-
-[Read the agent instructions](https://github.com/Wasim-Zaman/GitScribe/blob/4c2d171cdc4ffa0ebe9a724414320bbd0137d70a/main.py#L37-L86) &nbsp;·&nbsp; [See the validation code](https://github.com/Wasim-Zaman/GitScribe/blob/4c2d171cdc4ffa0ebe9a724414320bbd0137d70a/tools/output_rail.py#L78-L138)
-
-## Libraries and developer tools
-
-| Project | What you can do with it |
-| :--- | :--- |
-| [**ZATCA QR Generator**](https://github.com/Wasim-Zaman/zatca-qr-generator) | Generate QR codes for Saudi e-invoices from invoice details or signed data using TypeScript or JavaScript. |
-| [**Flutter Easy Paginate**](https://github.com/Wasim-Zaman/flutter_easy_paginate) | Load more items as a user scrolls through a list or grid. Supply your own `onNextPage` callback and loading widget. |
-| [**Uploadware**](https://github.com/Wasim-Zaman/uploadware) | Configure file fields, accepted MIME types, and size limits for Express routes using typed Multer middleware. |
-| [**Cubit Generator**](https://github.com/Wasim-Zaman/cubit_generator) | Generate a Flutter Cubit and its matching state file with a single Dart CLI command. |
-
-## What I’ve built with teams
-
-**Product data at GS1 Saudi Arabia**<br>
-I built the Foreign GTIN API v2 and an AI tool that suggests product classification codes (GPC) and customs codes (HS). For companies managing many products, I added bulk PDF generation for barcodes and QR codes.
-
-**Member and staff portals**<br>
-I developed the backend services for both GS1 portals. I also rewrote a legacy service in TypeScript, adding background workers and caching. I set up staging and Jenkins pipelines so the team could deploy without interrupting users.
-
-**Identity and access**<br>
-I built a Flutter authenticator that generates time-based one-time passwords. I’m now designing single sign-on with OpenID Connect.
-
-**Real-time patient queues at Nartec**<br>
-I worked on a queue management system that issues tickets and tracks patients across departments. The [Node.js API](https://github.com/Wasim-Zaman/qms_api_nartec) publishes queue changes over WebSockets. The [Flutter TV app](https://github.com/Wasim-Zaman/qms_tv_app) displays the queue in the waiting room.
-
+I’ve worked on both sides of a barcode scan. I led Flutter development for the GS1 KSA app, where I integrated the scanner. On the backend, I built an API that looks up product information by Global Trade Item Number (GTIN).
+- 🏢 At GS1 I design APIs and databases, build member and staff portals, and manage production deployments.
+- 📱 At SairaTec I’m building NanoMind, an app that runs AI models directly on your phone, even offline.
+- 🔐 My current focus is single sign-on with OpenID Connect, following my work on a Flutter authenticator for time-based one-time passwords.
+🚀 Featured repositories
+Project	What it does
+GitScribe	"Turn your Git history into a weekly work log for Google Sheets.
+<sub>Python · OpenAI Agents SDK</sub>"
+ZATCA QR Generator	"Generate QR codes for Saudi e-invoices from invoice fields or signed data.
+<sub>TypeScript · Node.js</sub>"
+Flutter Easy Paginate	"Load the next page of a list or grid as the user scrolls.
+<sub>Flutter · Dart</sub>"
+Uploadware	"Set accepted file types and size limits for Express uploads.
+<sub>TypeScript · Multer</sub>"
 <details>
-<summary><strong>My engineering toolkit</strong></summary>
+<summary><strong>🔍 Inside GitScribe · How do you catch a missing commit in an AI summary?</strong></summary>Five commits might describe a single feature. In a weekly report, that feature probably deserves one row.
+python main.py --repo ~/code/api "my commits this week"
+I let the model group related changes and write the summary. Each proposed row has to include the commit IDs behind it. Python checks those IDs against the original Git history and stops the export if a commit is missing, duplicated across rows, or unknown. Git supplies the dates.
 
-| Area | Tools I use |
-| :--- | :--- |
-| Backend | TypeScript, Node.js, NestJS, Express, Go, Python |
-| Storage | PostgreSQL, SQL Server, MongoDB, SQLite, Prisma |
-| Background jobs and messaging | Redis, BullMQ, WebSockets, Socket.IO |
-| Mobile | Flutter, Dart, Riverpod, BLoC, Dio, iOS Live Activities |
-| Infrastructure | Docker, Jenkins, GitHub Actions, Azure, Linux, Nginx, IIS, PM2 |
-| Applied AI | OpenAI Agents SDK, LangGraph, embeddings, retrieval-augmented generation, on-device inference |
-
-</details>
-
-## Work with me
-
-I’m interested in collaborating on Flutter packages, Node.js tooling, and AI applications that work offline. If you use one of my libraries, I’d love to hear about a case it doesn’t handle yet. An example input and the result you expected are a great place to start.
-
-[wasimxaman13@gmail.com](mailto:wasimxaman13@gmail.com) &nbsp;·&nbsp; [Connect on LinkedIn](https://www.linkedin.com/in/wasim-zaman-8227a6252/)
+Read the agent instructions · See the validator
+</details><details>
+<summary><strong>🧩 More projects · Real-time queues, tracking apps and Flutter tooling</strong></summary>- QMS brings patient check-in, ticket generation, and departmental queues together. The Node.js API publishes updates over WebSockets, and the Flutter TV app displays the queue in the waiting room.
+- GTrack combines Flutter, Firebase, and Node.js for real-time location tracking.
+- Cubit Generator creates a Flutter Cubit and its state file with a single command, cubit_generator --name Cart.
+</details><p align="center"><a href="https://github.com/Wasim-Zaman?tab=repositories"><strong>Browse all my repositories →</strong></a></p>🛠️ My engineering toolkit
+📱 Mobile and web
+<img src="https://skillicons.dev/icons?i=flutter,dart,js,ts,html,css,androidstudio&amp;theme=dark&amp;perline=8" alt="Flutter, Dart, JavaScript, TypeScript, HTML, CSS and Android Studio" />Riverpod · BLoC · GetX · Dio · iOS Live Activities · App Store and Google Play releases
+⚙️ Backend and APIs
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,go,py,postman,git&amp;theme=dark&amp;perline=8" alt="Node.js, NestJS, Express, Go, Python, Postman and Git" />REST · WebSockets · Socket.IO · OAuth · OpenID Connect · Background jobs with BullMQ
+🗄️ Databases and storage
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,redis,prisma,sqlite,supabase,firebase&amp;theme=dark&amp;perline=8" alt="PostgreSQL, MySQL, MongoDB, Redis, Prisma, SQLite, Supabase and Firebase" />SQL Server · Mongoose · Schema design · Migrations · Caching
+☁️ Infrastructure and delivery
+<img src="https://skillicons.dev/icons?i=docker,jenkins,githubactions,azure,linux,nginx,github&amp;theme=dark&amp;perline=8" alt="Docker, Jenkins, GitHub Actions, Azure, Linux, Nginx and GitHub" />Azure Windows VMs · IIS and ARR · PM2 · Linux VPS · Reverse proxies · CI/CD
+🧠 Applied AI
+   
+I’ve used AI to suggest product classification and customs codes at GS1, summarize engineering work in GitScribe, and run models offline in NanoMind.
+📈 GitHub activity
+<p align="center">
+  <a href="https://github.com/Wasim-Zaman?tab=overview"><img src="https://streak-stats.demolab.com/?user=Wasim-Zaman&amp;background=11132A&amp;hide_border=true&amp;border_radius=14&amp;ring=A98DFF&amp;fire=FF889E&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=7BF3D4&amp;sideLabels=CAC6F5&amp;dates=B6B6D9&amp;stroke=464366" alt="Wasim Zaman’s GitHub contributions and streaks" width="78%" /></a>
+  <a href="https://github.com/Wasim-Zaman?tab=overview"><img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Wasim-Zaman&amp;bg_color=11132a&amp;color=cac6f5&amp;line=79ebd1&amp;point=ff899d&amp;area=true&amp;area_color=7550be&amp;hide_border=true&amp;radius=14&amp;days=31&amp;custom_title=Contributions%20over%20the%20last%2031%20days" alt="GitHub contribution graph for the last 31 days" width="100%" /></a>
+</p>🤝 Let’s collaborate
+I’m especially interested in Flutter packages, Node.js developer tools, and AI that works offline. If you use one of my libraries and find an edge case, open an issue with a small example. I’d love to see what you’re building.
+<p align="center">
+  <strong><a href="mailto:wasimxaman13@gmail.com">wasimxaman13@gmail.com</a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/wasim-zaman-8227a6252/">LinkedIn</a> &nbsp;·&nbsp; <a href="https://wasim-zaman-portfolio.vercel.app/">Portfolio</a></strong>
+</p><p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Wasim-Zaman&amp;style=flat-square&amp;label=PROFILE+VIEWS&amp;color=7552bb" alt="Profile views" />
+</p>
